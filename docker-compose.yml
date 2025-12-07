@@ -1,0 +1,15 @@
+# docker-compose.yml
+services:
+  ollama:
+    image: ollama/ollama:0.1.48
+    container_name: ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+    environment:
+      - OLLAMA_HOST=0.0.0.0:11434
+    # mem_limit не ставим — пусть использует swap
+
+volumes:
+  ollama_data:

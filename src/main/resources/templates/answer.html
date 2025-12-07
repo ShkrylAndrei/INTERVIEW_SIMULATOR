@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Результат оценки</title>
+</head>
+<body>
+<h2>Привет, <span th:text="${name}">Имя</span>!</h2>
+<p><strong>Ваш ответ:</strong> <span th:text="${answer}">Ответ</span></p>
+<hr/>
+<h3>Оценка от ИИ:</h3>
+<pre th:text="${result}">Результат</pre>
+</body>
+</html>

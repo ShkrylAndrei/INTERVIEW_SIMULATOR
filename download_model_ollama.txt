@@ -1,0 +1,23 @@
+docker exec -it ollama ollama pull llama3:8b-instruct-q4_0
+
+
+--Менее требовательная к памяти модель, если
+--ОЗУ не хватает, то ollama очень долго генерит ответ
+docker exec -it ollama ollama pull llama3:8b-instruct-q3_K_M
+
+--Еще менее требовательная к памяти модель (смотри описание в experiment1.txt)
+--https://ollama.com/search
+--docker exec -it ollama ollama pull phi3:mini-4k-instruct-q4 --так не качает
+--docker exec -it ollama ollama pull phi3:mini-4k-instruct
+Phi-3 Mini – 3B parameters – ollama run phi3:mini
+Phi-3 Medium – 14B parameters – ollama run phi3:medium
+4k ollama run phi3:mini ollama run phi3:medium
+128k ollama run phi3:medium-128k
+https://ollama.com/library/phi3:3.8b
+docker exec -it ollama ollama pull phi3:mini
+
+--Еще менее менее требовательная модель к памяти (смотри описание в experiment1.txt)
+-- docker exec -it ollama ollama pull gemma2:2b-instruct-q4_K_M --не качает говорит есть
+--более новая версия, ссылка на модель
+https://ollama.com/library/gemma3
+

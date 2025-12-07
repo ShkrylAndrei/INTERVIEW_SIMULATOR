@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><title>Эмулятор собеседования</title></head>
+<body>
+<h1>Эмулятор собеседования Business Analyst</h1>
+<form method="post" th:action="@{/start}">
+    <label>Ваше имя: <input type="text" name="name" required /></label>
+    <label>Ваше ответ на вопрос ЧТО ТАКОЕ REST: <input type="text" name="answer" required /></label>
+    <button type="submit">Начать собеседование</button>
+</form>
+</body>
+</html>

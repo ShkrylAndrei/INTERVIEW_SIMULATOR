@@ -1,0 +1,11 @@
+Запустить Ollama
+docker-compose up -d
+
+Скачать модель
+docker exec -it ollama ollama pull phi3:mini
+
+Проверить список
+docker exec ollama ollama list
+
+Запустить Spring Boot
+mvn spring-boot:run
